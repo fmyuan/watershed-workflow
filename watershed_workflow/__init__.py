@@ -62,6 +62,8 @@ __all__ = [
     'tessalateRiverAligned', 'elevate', 'getDatasetOnMesh',
     'getShapePropertiesOnMesh', 'makeMap',
 ]
+import watershed_workflow.elm_domain as elm_domain
+
 
 #
 # functions for relating objects
